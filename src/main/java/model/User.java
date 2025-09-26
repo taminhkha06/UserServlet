@@ -12,7 +12,7 @@ public class User {
     private String email;
     private String country;
 
-    public User() {
+    public User(int id1, String name1, String email1) {
     }
 
     public User(int id, String name, String password, String email, String country) {

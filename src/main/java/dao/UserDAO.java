@@ -98,4 +98,8 @@ public class UserDAO {
         }
         return false;
     }
+
+    public List<User> getAllUsers() {
+        return selectAllUsers();
+    }
 }
